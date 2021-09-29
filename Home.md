@@ -145,7 +145,7 @@ Do you want to build a custom widget for ****Pock****? Consult [**PockKit**](htt
 
 ## Contributions
 
-Please look at the [Contributing](CONTRIBUTING.md) file to know the guidelines needed to submit an issue or a pull request.
+Please look at the [[CONTRIBUTING|CONTRIBUTING]] page to know the guidelines needed to submit an issue or a pull request.
 
 
 ## Dependencies
