@@ -1,5 +1,3 @@
-<img src="https://pock.app/_nuxt/img/pock-icon-big-sur.53a4c62.png" width="50"/>
-
 With these guidelines, we hope to make contributing to this project as easy as possible, whether it's:
 
 - Reporting a bug
