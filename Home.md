@@ -165,10 +165,10 @@ Please look at the [Contributing](CONTRIBUTING.md) file to know the guidelines n
 
 ## Translated READMEs
 
-🇺🇸 [English](README.md) | 🇨🇳 [中文](.github/READMES/README.cn.md) | 🇯🇵 [日本語](.github/READMES/README.ja.md) | 🇹🇷 [Türkçe](.github/READMES/README.tr.md)
+🇺🇸 **English** | 🇨🇳 [中文](https://github.com/pock/pock/blob/main/.github/READMES/README.cn.md) | 🇯🇵 [日本語](https://github.com/pock/pock/blob/main/.github/READMES/README.ja.md) | 🇹🇷 [Türkçe](https://github.com/pock/pock/blob/main/.github/READMES/README.tr.md)
 
 <small>* _Some translations may be different or incomplete_</small>_.
 
 
 ## License
-Under MIT license. See [LICENSE](LICENSE.md) file for further information.
+Under MIT license. See [LICENSE](https://github.com/pock/pock/blob/main/LICENSE.md) file for further information.
